@@ -32,6 +32,7 @@ input::placeholder{color:#6B6A66}
 .logo{font-size:20px!important}
 .arlogo{display:none}
 .letterfig{flex:1 1 100%!important}
+.heroimg{height:auto!important;min-height:0!important;aspect-ratio:1080/1310}
 .hdr{gap:12px!important}
 .cta{padding:10px 16px!important;font-size:15px!important;white-space:nowrap}
 .steprow{gap:6px 16px!important;padding:24px 0!important}
@@ -63,7 +64,7 @@ html{scroll-behavior:smooth}
 </header>
 
 <div style="background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 43px, rgba(92, 130, 140, 0.15) 43px, rgba(92, 130, 140, 0.15) 44px)">
-<section id="top" class="hero" style="max-width: 1240px; margin: 0 auto; padding: 72px 32px 112px; display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-end">
+<section id="top" class="hero" style="max-width: 1240px; margin: 0 auto; padding: 72px 32px 112px; display: flex; flex-wrap: wrap; gap: 64px; align-items: stretch">
 <div style="flex: 999 1 560px; min-width: 0">
 <p style="font-size: 17px; margin: 0 0 28px; color: #4A4945">Guided creative writing experiences, in Cairo and online</p>
 <h1 class="h1" style="font-family: 'Young Serif', Georgia, serif; font-weight: 400; font-size: clamp(48px, 7vw, 104px); line-height: 1.12; letter-spacing: -0.01em; margin: 0"><span class="hl">Bring a story.</span><br><span class="hl" style="padding-left: 0.8em">A screenplay.</span><br><span class="hl" style="padding-left: 1.6em">A journal.</span><br><span class="hl" style="margin-top: 0.14em; padding-left: 2.4em; color: #5B2A6E">A first line.</span></h1>
@@ -74,7 +75,7 @@ html{scroll-behavior:smooth}
 </div>
 </div>
 <div style="flex: 1 1 320px; min-width: 0">
-<img loading="lazy" src="images/at-the-mic.jpg" alt="Maysan reading at the microphone in a paisley scarf, an oud hanging on the wall behind her" style="display: block; width: 100%; aspect-ratio: 1080 / 1310; object-fit: cover">
+<img src="images/at-the-mic.jpg" alt="Maysan reading at the microphone in a paisley scarf, an oud hanging on the wall behind her" class="heroimg" style="display: block; width: 100%; height: 100%; min-height: 440px; object-fit: cover; object-position: center 30%">
 </div>
 </section>
 </div>
